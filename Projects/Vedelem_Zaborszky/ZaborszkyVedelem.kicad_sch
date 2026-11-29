@@ -5722,6 +5722,18 @@
 		)
 		(uuid "034a3846-c26b-4dab-8497-99df9de638d6")
 	)
+	(text "Az áramkorlátból jövő DC jel érzékelésre a \nmásik csatorna DC érzékelőjével kiegészíteni\na kapcsolást, ahogy eredetileg volt."
+		(exclude_from_sim no)
+		(at 144.78 109.22 0)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.4)
+				(bold yes)
+			)
+		)
+		(uuid "33a9fcbc-5259-4436-9cd4-53beb7ae95a8")
+	)
 	(text "+"
 		(exclude_from_sim no)
 		(at 68.58 137.16 0)
