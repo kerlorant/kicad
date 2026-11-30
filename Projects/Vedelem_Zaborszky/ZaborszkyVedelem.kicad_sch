@@ -5714,25 +5714,13 @@
 	)
 	(text "+11V"
 		(exclude_from_sim no)
-		(at 144.78 119.38 0)
+		(at 152.4 116.84 0)
 		(effects
 			(font
 				(size 1.6 1.6)
 			)
 		)
 		(uuid "034a3846-c26b-4dab-8497-99df9de638d6")
-	)
-	(text "Az áramkorlátból jövő DC jel érzékelésre a \nmásik csatorna DC érzékelőjével kiegészíteni\na kapcsolást, ahogy eredetileg volt."
-		(exclude_from_sim no)
-		(at 144.78 109.22 0)
-		(effects
-			(font
-				(size 2 2)
-				(thickness 0.4)
-				(bold yes)
-			)
-		)
-		(uuid "33a9fcbc-5259-4436-9cd4-53beb7ae95a8")
 	)
 	(text "+"
 		(exclude_from_sim no)
@@ -5743,6 +5731,16 @@
 			)
 		)
 		(uuid "428c7984-2d07-4691-977c-d31b00f959c8")
+	)
+	(text "+11V"
+		(exclude_from_sim no)
+		(at 144.78 162.56 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+		)
+		(uuid "476a681f-2425-4666-948a-6dc55d911d6c")
 	)
 	(text "Hangsugárzó Védelem (Záborszky László)"
 		(exclude_from_sim no)
@@ -5851,6 +5849,18 @@
 		(uuid "1c018df7-0879-4d7d-a91a-07341e87d797")
 	)
 	(junction
+		(at 123.19 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2629c565-a4cf-4677-930b-f79d28e50fe5")
+	)
+	(junction
+		(at 107.95 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28d4002f-9b8b-4ce9-837f-15718c26de9a")
+	)
+	(junction
 		(at 130.81 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5873,6 +5883,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "343bfc3e-5b42-4925-9b0c-9c9434268657")
+	)
+	(junction
+		(at 148.59 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "35a3f4a4-8e34-4126-8474-cc739806db04")
 	)
 	(junction
 		(at 78.74 105.41)
@@ -5969,6 +5985,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7cba17ba-8463-405e-a8d0-6e336b911de9")
+	)
+	(junction
+		(at 153.67 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d149562-55e9-4828-931b-48e51f372058")
 	)
 	(junction
 		(at 172.72 140.97)
@@ -6115,6 +6137,12 @@
 		(uuid "c8a92db1-6ff3-46ed-b862-2a1b9890f754")
 	)
 	(junction
+		(at 135.89 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ca772350-f3e8-4925-830e-2b32e3a3da81")
+	)
+	(junction
 		(at 68.58 127)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6125,6 +6153,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d5b00d79-8db4-4b70-859c-bc7c0aeb5dbc")
+	)
+	(junction
+		(at 130.81 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d6b2c2ba-6648-4ac2-9a00-6d79985a9495")
 	)
 	(junction
 		(at 158.75 77.47)
@@ -6195,6 +6229,16 @@
 			(type default)
 		)
 		(uuid "00b48c98-8374-4766-afe1-59d0a92d8319")
+	)
+	(wire
+		(pts
+			(xy 148.59 118.11) (xy 148.59 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06722e14-5dd8-46ae-9204-be53b4823158")
 	)
 	(wire
 		(pts
@@ -6308,6 +6352,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 143.51) (xy 135.89 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13866e43-415e-4cb7-8902-19ceec5a2186")
+	)
+	(wire
+		(pts
 			(xy 186.69 138.43) (xy 186.69 140.97)
 		)
 		(stroke
@@ -6388,6 +6442,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 160.02) (xy 153.67 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fa3c4e3-1ae1-491b-b314-eb8140835d84")
+	)
+	(wire
+		(pts
 			(xy 143.51 76.2) (xy 143.51 83.82)
 		)
 		(stroke
@@ -6428,6 +6492,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 144.78) (xy 107.95 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "250f0147-31c1-48b3-95a0-cd890516a1c4")
+	)
+	(wire
+		(pts
 			(xy 71.12 101.6) (xy 68.58 101.6)
 		)
 		(stroke
@@ -6448,6 +6522,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 153.67) (xy 119.38 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "276e8918-0e01-4683-8f3b-31343f689f58")
+	)
+	(wire
+		(pts
 			(xy 113.03 88.9) (xy 110.49 88.9)
 		)
 		(stroke
@@ -6458,7 +6542,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 146.05) (xy 233.68 146.05)
+			(xy 93.98 165.1) (xy 233.68 165.1)
 		)
 		(stroke
 			(width 0)
@@ -6525,6 +6609,16 @@
 			(type default)
 		)
 		(uuid "2bcfc1cd-9887-4dec-9d94-6c0f22faa90f")
+	)
+	(wire
+		(pts
+			(xy 153.67 162.56) (xy 176.53 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2befc111-9301-44a4-bb54-e862be0d6d81")
 	)
 	(wire
 		(pts
@@ -6618,6 +6712,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 149.86) (xy 107.95 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3893e3db-dec3-4f2d-8f32-b0f472cfda7d")
+	)
+	(wire
+		(pts
 			(xy 212.09 107.95) (xy 212.09 105.41)
 		)
 		(stroke
@@ -6638,7 +6742,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 121.92) (xy 148.59 83.82)
+			(xy 148.59 121.92) (xy 148.59 118.11)
 		)
 		(stroke
 			(width 0)
@@ -6918,6 +7022,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 153.67) (xy 135.89 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b9ca9f0-c150-4830-89da-ed1efbea9974")
+	)
+	(wire
+		(pts
 			(xy 96.52 120.65) (xy 96.52 115.57)
 		)
 		(stroke
@@ -6928,7 +7042,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 83.82) (xy 233.68 146.05)
+			(xy 233.68 83.82) (xy 233.68 165.1)
 		)
 		(stroke
 			(width 0)
@@ -6966,6 +7080,16 @@
 		)
 		(uuid "60071a8f-285b-4863-ac5b-b67f0d8c9746")
 	)
+	(wire
+		(pts
+			(xy 135.89 143.51) (xy 135.89 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "608b8549-489d-4697-9025-1f47ad3fb44b")
+	)
 	(polyline
 		(pts
 			(xy -171.45 5.08) (xy -171.45 105.41)
@@ -6985,6 +7109,16 @@
 			(type default)
 		)
 		(uuid "61be5a78-83b1-47c0-a771-f1683cd1e594")
+	)
+	(wire
+		(pts
+			(xy 153.67 162.56) (xy 153.67 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61dd7660-ccf0-423a-ba3f-38f0c8629faf")
 	)
 	(wire
 		(pts
@@ -7048,6 +7182,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 153.67) (xy 96.52 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d9ace1d-4f62-4c5e-977d-db3e0fb62eef")
+	)
+	(wire
+		(pts
 			(xy 130.81 140.97) (xy 130.81 138.43)
 		)
 		(stroke
@@ -7095,6 +7239,16 @@
 			(type default)
 		)
 		(uuid "7200874e-1ec9-499c-8e36-16bdbb0547fb")
+	)
+	(wire
+		(pts
+			(xy 176.53 118.11) (xy 176.53 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73bbfb11-be35-4fa2-b302-741a12869947")
 	)
 	(wire
 		(pts
@@ -7148,6 +7302,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 149.86) (xy 123.19 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a9a3043-c586-48c2-85c6-fdd0c1ba197e")
+	)
+	(wire
+		(pts
 			(xy 162.56 72.39) (xy 162.56 77.47)
 		)
 		(stroke
@@ -7155,6 +7319,16 @@
 			(type default)
 		)
 		(uuid "7aab9dd2-d997-4513-9197-b2fdb4308d78")
+	)
+	(wire
+		(pts
+			(xy 172.72 148.59) (xy 172.72 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c013c4c-e764-4f64-850e-c010b55655f0")
 	)
 	(wire
 		(pts
@@ -7175,6 +7349,16 @@
 			(type default)
 		)
 		(uuid "8266e72e-1fb1-4fd9-80ea-b22fc5966c2f")
+	)
+	(wire
+		(pts
+			(xy 148.59 118.11) (xy 176.53 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8502f4f4-998f-43a3-ac3d-b3222250f48b")
 	)
 	(wire
 		(pts
@@ -7205,6 +7389,16 @@
 			(type default)
 		)
 		(uuid "87b6c899-e943-4b65-9a24-b3ca152bbacf")
+	)
+	(wire
+		(pts
+			(xy 143.51 158.75) (xy 143.51 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87ecfe67-691e-4fb2-b5fd-5300b5176781")
 	)
 	(wire
 		(pts
@@ -7358,13 +7552,23 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 128.27) (xy 93.98 146.05)
+			(xy 93.98 128.27) (xy 93.98 165.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "97daf4fb-281d-4ae6-8743-dfc76e62baab")
+	)
+	(wire
+		(pts
+			(xy 165.1 153.67) (xy 161.29 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "993fa5ee-3070-4eee-b71b-284e1b3874d5")
 	)
 	(wire
 		(pts
@@ -7398,6 +7602,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 151.13) (xy 130.81 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cc633a0-6f66-47b1-90e1-9637350b40bf")
+	)
+	(wire
+		(pts
 			(xy 217.17 97.79) (xy 218.44 97.79)
 		)
 		(stroke
@@ -7425,6 +7639,26 @@
 			(type default)
 		)
 		(uuid "9f9b095e-ccd8-4d36-aa09-a51b01ae5ccb")
+	)
+	(wire
+		(pts
+			(xy 143.51 148.59) (xy 143.51 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a004a3f3-5101-4fcf-81a9-16ce3134d002")
+	)
+	(wire
+		(pts
+			(xy 123.19 153.67) (xy 130.81 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4376905-31df-41dd-9c15-c9a3e1340db1")
 	)
 	(wire
 		(pts
@@ -7528,6 +7762,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 153.67) (xy 111.76 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1939df5-1ff5-4e02-8f9d-fbcd3a88dace")
+	)
+	(wire
+		(pts
 			(xy 170.18 72.39) (xy 172.72 72.39)
 		)
 		(stroke
@@ -7555,6 +7799,16 @@
 			(type default)
 		)
 		(uuid "b308460f-872d-469e-8fd6-bcb8b38e1c57")
+	)
+	(wire
+		(pts
+			(xy 153.67 160.02) (xy 153.67 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b45b0d03-17b8-400f-a0c7-f81e13521a2b")
 	)
 	(wire
 		(pts
@@ -7675,6 +7929,26 @@
 			(type default)
 		)
 		(uuid "c53f21ba-2d4b-4022-bf4a-845e8107ecfb")
+	)
+	(wire
+		(pts
+			(xy 104.14 153.67) (xy 107.95 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c545f296-3e2a-4cb8-aa1e-b042b6d747fe")
+	)
+	(wire
+		(pts
+			(xy 153.67 148.59) (xy 153.67 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7aa6361-bdfe-4357-8c21-e7c68c55667f")
 	)
 	(polyline
 		(pts
@@ -7828,6 +8102,26 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 144.78) (xy 123.19 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7ad5204-1902-4c6a-8761-636fb3c5b4e3")
+	)
+	(wire
+		(pts
+			(xy 105.41 140.97) (xy 107.95 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7d258ad-0491-440b-9f23-6ea0d640f805")
+	)
+	(wire
+		(pts
 			(xy 71.12 123.19) (xy 68.58 123.19)
 		)
 		(stroke
@@ -7928,6 +8222,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 140.97) (xy 130.81 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef676019-2a82-4f50-b10a-15b48b8d0883")
+	)
+	(wire
+		(pts
 			(xy 158.75 77.47) (xy 162.56 77.47)
 		)
 		(stroke
@@ -7938,7 +8242,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 121.92) (xy 148.59 121.92)
+			(xy 148.59 121.92) (xy 153.67 121.92)
 		)
 		(stroke
 			(width 0)
@@ -8269,6 +8573,88 @@
 		)
 	)
 	(symbol
+		(lib_id "000_Small_Device:C")
+		(at 107.95 147.32 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0bf1f778-4cb0-4113-9c8e-dcd4254eb676")
+		(property "Reference" "C12"
+			(at 109.22 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2,2uF"
+			(at 109.22 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 107.95 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4635a144-78df-4114-aec6-88649d70a3f4")
+		)
+		(pin "2"
+			(uuid "efdda8a6-6bf6-48ea-a2be-cc58e1dca8b1")
+		)
+		(instances
+			(project "ZaborszkyVedelem"
+				(path "/e1c51cef-4573-421c-80e0-19d6e8260af0"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "000_Small_Device:R")
 		(at 100.33 66.04 0)
 		(unit 1)
@@ -8345,6 +8731,114 @@
 			(project "ZaborszkyVedelem"
 				(path "/e1c51cef-4573-421c-80e0-19d6e8260af0"
 					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Transistor_NPN_EBC_1")
+		(lib_id "000_Small_Device:Transistor_NPN_EBC")
+		(at 140.97 153.67 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2001ca54-e9a8-4576-92c7-66440cc011f6")
+		(property "Reference" "T12"
+			(at 137.16 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BC238"
+			(at 134.62 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "NPN transistor, emitter/base/collector"
+			(at 140.97 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 140.97 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 140.97 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5ca2f5d4-6709-4804-a1e5-cc3994969e58")
+		)
+		(pin "1"
+			(uuid "2a043111-8a10-4a1c-8c1c-9ffb590eb4ef")
+		)
+		(pin "3"
+			(uuid "6bf71bb3-59a9-4c17-aca7-718cd965caed")
+		)
+		(instances
+			(project "ZaborszkyVedelem"
+				(path "/e1c51cef-4573-421c-80e0-19d6e8260af0"
+					(reference "T12")
 					(unit 1)
 				)
 			)
@@ -8455,6 +8949,113 @@
 		)
 	)
 	(symbol
+		(lib_name "Transistor_NPN_EBC_2")
+		(lib_id "000_Small_Device:Transistor_NPN_EBC")
+		(at 167.64 148.59 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2060143c-a0d6-4a02-964f-e0a65ce6abbe")
+		(property "Reference" "T14"
+			(at 170.18 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BC238"
+			(at 172.72 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "NPN transistor, emitter/base/collector"
+			(at 167.64 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 167.64 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 167.64 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7ac6bdbd-6381-4cff-ab3d-56ed5207152b")
+		)
+		(pin "3"
+			(uuid "d9b25ebf-d83e-4d04-ab6b-cb55f0bab308")
+		)
+		(pin "1"
+			(uuid "1001cc32-fc1e-45cd-99c5-63238d44f8db")
+		)
+		(instances
+			(project "ZaborszkyVedelem"
+				(path "/e1c51cef-4573-421c-80e0-19d6e8260af0"
+					(reference "T14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "000_Small_Device:C")
 		(at 167.64 72.39 90)
 		(unit 1)
@@ -8529,6 +9130,95 @@
 			(project "ZaborszkyVedelem"
 				(path "/e1c51cef-4573-421c-80e0-19d6e8260af0"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "000_Small_Device:Csatlakozo")
+		(at 91.44 154.94 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "29dbfd95-06c5-4e74-b5c7-39e7b00b6d13")
+		(property "Reference" "Áramkorlát1"
+			(at 91.44 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.3 1.3)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 91.44 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 155.702 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 91.44 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Érték2" "Kimenete"
+			(at 90.17 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin ""
+			(uuid "c85aeb95-90ec-4daa-bf54-35c9e17bf954")
+		)
+		(instances
+			(project "ZaborszkyVedelem"
+				(path "/e1c51cef-4573-421c-80e0-19d6e8260af0"
+					(reference "Áramkorlát1")
 					(unit 1)
 				)
 			)
@@ -9260,6 +9950,87 @@
 	)
 	(symbol
 		(lib_id "000_Small_Device:R")
+		(at 115.57 153.67 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3e79dd00-c93c-4aa8-af77-e5977c3f9d07")
+		(property "Reference" "R19"
+			(at 115.57 160.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "68k"
+			(at 115.57 157.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 151.892 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 115.57 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c94d37f7-e4e5-4552-8bc2-7502906f454b")
+		)
+		(pin "1"
+			(uuid "0550f946-e406-44c2-b48a-f2950a612bf6")
+		)
+		(instances
+			(project "ZaborszkyVedelem"
+				(path "/e1c51cef-4573-421c-80e0-19d6e8260af0"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "000_Small_Device:R")
 		(at 181.61 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -9801,6 +10572,86 @@
 			(project "ZaborszkyVedelem"
 				(path "/e1c51cef-4573-421c-80e0-19d6e8260af0"
 					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "000_Small_Device:R")
+		(at 100.33 153.67 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "54566c50-3ccd-4788-93f6-653d1c54aa35")
+		(property "Reference" "R18"
+			(at 100.33 158.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "30k"
+			(at 100.33 156.21 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 151.892 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 100.33 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f8b61456-7e40-4179-8457-cf5b726f5136")
+		)
+		(pin "2"
+			(uuid "68a4c421-c3ea-47e6-b06a-ba744756ab54")
+		)
+		(instances
+			(project "ZaborszkyVedelem"
+				(path "/e1c51cef-4573-421c-80e0-19d6e8260af0"
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -10709,6 +11560,113 @@
 		)
 	)
 	(symbol
+		(lib_id "000_Small_Device:Transistor_PNP_EBC")
+		(at 156.21 153.67 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "86360b17-beb7-4c39-9573-cf8069aa0424")
+		(property "Reference" "T13"
+			(at 160.02 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BC214"
+			(at 162.56 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 151.13 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PNP transistor, emitter/base/collector"
+			(at 156.21 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "PNP"
+			(at 156.21 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 156.21 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "154343b7-6b82-4443-b793-ebf9e10a279b")
+		)
+		(pin "1"
+			(uuid "e91147fc-a912-4371-a777-e9abe103cff8")
+		)
+		(pin "2"
+			(uuid "a1b0d4f9-ebaf-476a-a52f-4d5f20510c21")
+		)
+		(instances
+			(project "ZaborszkyVedelem"
+				(path "/e1c51cef-4573-421c-80e0-19d6e8260af0"
+					(reference "T13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "000_Small_Device:PWR_FLAG")
 		(at 78.74 59.69 0)
 		(unit 1)
@@ -10902,7 +11860,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "924068eb-ac4c-4d77-820a-cb7893fa5f9d")
-		(property "Reference" "Relé1"
+		(property "Reference" "Rele1"
 			(at 236.22 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10973,7 +11931,7 @@
 		(instances
 			(project "ZaborszkyVedelem"
 				(path "/e1c51cef-4573-421c-80e0-19d6e8260af0"
-					(reference "Relé1")
+					(reference "Rele1")
 					(unit 1)
 				)
 			)
@@ -11791,6 +12749,88 @@
 			(project "ZaborszkyVedelem"
 				(path "/e1c51cef-4573-421c-80e0-19d6e8260af0"
 					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "000_Small_Device:C")
+		(at 123.19 147.32 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a11892ec-a800-446e-a6c8-369552fcf98e")
+		(property "Reference" "C13"
+			(at 124.46 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 124.46 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 123.19 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a1e53e53-39a9-4a77-a623-55fccf73b513")
+		)
+		(pin "2"
+			(uuid "cc29ba77-7cd7-4bd0-9278-6aef69d8fdda")
+		)
+		(instances
+			(project "ZaborszkyVedelem"
+				(path "/e1c51cef-4573-421c-80e0-19d6e8260af0"
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -13591,8 +14631,9 @@
 		)
 	)
 	(symbol
-		(lib_id "000_Small_Device:GNDD")
-		(at 107.95 140.97 0)
+		(lib_id "000_Small_Device:R")
+		(at 130.81 147.32 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13600,32 +14641,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f1107b67-40d9-41e3-a970-9b4a2b6e08f2")
-		(property "Reference" "#PWR03"
-			(at 107.95 147.32 0)
-			(hide yes)
+		(uuid "ed6eb069-9025-480d-8c1a-93d93c417c8e")
+		(property "Reference" "R20"
+			(at 132.08 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GNDD"
-			(at 107.95 144.78 0)
-			(hide yes)
+		(property "Value" "1M"
+			(at 132.08 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 107.95 140.97 0)
+		(property "Footprint" ""
+			(at 129.032 147.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13636,7 +14676,89 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 140.97 0)
+			(at 130.81 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 130.81 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "58ae6695-c30e-4d35-8041-a3ba31cc8386")
+		)
+		(pin "1"
+			(uuid "09877064-0095-460a-bb8b-447119356f40")
+		)
+		(instances
+			(project "ZaborszkyVedelem"
+				(path "/e1c51cef-4573-421c-80e0-19d6e8260af0"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "000_Small_Device:GNDD")
+		(at 105.41 140.97 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f1107b67-40d9-41e3-a970-9b4a2b6e08f2")
+		(property "Reference" "#PWR03"
+			(at 99.06 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 105.41 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13647,7 +14769,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 107.95 140.97 0)
+			(at 105.41 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
