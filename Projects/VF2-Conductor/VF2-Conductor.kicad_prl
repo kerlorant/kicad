@@ -85,7 +85,32 @@
   },
   "open_jobsets": [],
   "project": {
-    "files": []
+    "files": [
+      {
+        "name": "VF2-Conductor.kicad_sch",
+        "open": false,
+        "window": {
+          "display": 0,
+          "maximized": true,
+          "pos_x": 47,
+          "pos_y": 255,
+          "size_x": 1233,
+          "size_y": 465
+        }
+      },
+      {
+        "name": "VF2-Conductor.kicad_pro",
+        "open": false,
+        "window": {
+          "display": 0,
+          "maximized": true,
+          "pos_x": 110,
+          "pos_y": 81,
+          "size_x": 1151,
+          "size_y": 680
+        }
+      }
+    ]
   },
   "schematic": {
     "hierarchy_collapsed": [],

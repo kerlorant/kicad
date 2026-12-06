@@ -1,0 +1,116 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "2477b115-4c8c-43b9-b0b1-b5b3842400cf")
+	(paper "A4")
+	(lib_symbols)
+	(text "R321-et trimmerre cseréld (nyugalmi áram)"
+		(exclude_from_sim no)
+		(at 129.54 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1616df8c-1d19-45a6-8a95-a05b53dc55cc")
+	)
+	(polyline
+		(pts
+			(xy 220.98 54.61) (xy 220.98 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06b3e0e6-41d3-4551-9144-4bc44a545cb6")
+	)
+	(polyline
+		(pts
+			(xy -217.17 148.59) (xy -17.78 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a0b47ce-248e-4d03-8892-5a6e1408dc41")
+	)
+	(polyline
+		(pts
+			(xy -217.17 12.7) (xy -217.17 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26629502-e6d3-47aa-9d47-53bdf051494e")
+	)
+	(polyline
+		(pts
+			(xy -17.78 12.7) (xy -17.78 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31962f4c-6cd7-46e1-a01a-0c1e07d87006")
+	)
+	(polyline
+		(pts
+			(xy 220.98 154.94) (xy 76.2 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35e0802b-c4f4-4965-b275-b30519108a9f")
+	)
+	(polyline
+		(pts
+			(xy -217.17 12.7) (xy -17.78 12.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d31c9c8-2e62-4f26-86fb-7fb64e7f07a3")
+	)
+	(polyline
+		(pts
+			(xy 76.2 54.61) (xy 220.98 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dab32d42-6bca-410c-9b37-6ca66d97bb0b")
+	)
+	(polyline
+		(pts
+			(xy 76.2 54.61) (xy 76.2 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f99af068-03c3-49af-a89b-f66fe1cec7a7")
+	)
+	(group ""
+		(uuid "053bc7e2-df28-43b0-9de5-f29d3e2a48d2")
+		(members "0a0b47ce-248e-4d03-8892-5a6e1408dc41" "26629502-e6d3-47aa-9d47-53bdf051494e"
+			"31962f4c-6cd7-46e1-a01a-0c1e07d87006" "3d31c9c8-2e62-4f26-86fb-7fb64e7f07a3"
+		)
+	)
+	(group ""
+		(uuid "474ef324-e420-4f6e-9f0e-2a71a35fe786")
+		(members "06b3e0e6-41d3-4551-9144-4bc44a545cb6" "35e0802b-c4f4-4965-b275-b30519108a9f"
+			"dab32d42-6bca-410c-9b37-6ca66d97bb0b" "f99af068-03c3-49af-a89b-f66fe1cec7a7"
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

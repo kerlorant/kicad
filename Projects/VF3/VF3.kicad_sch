@@ -1,0 +1,106 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "bf1afadf-d028-4ead-b4b8-b059d20cd872")
+	(paper "A4")
+	(lib_symbols)
+	(polyline
+		(pts
+			(xy 101.6 45.72) (xy 246.38 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2127c5a3-46cd-4510-9292-cae4b87b0966")
+	)
+	(polyline
+		(pts
+			(xy 273.05 29.21) (xy 273.05 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42e5b06e-4d2d-4a66-ae8a-af808efa32cd")
+	)
+	(polyline
+		(pts
+			(xy 246.38 146.05) (xy 101.6 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65ec5ec1-1a24-4d74-b26a-094cd20ebad3")
+	)
+	(polyline
+		(pts
+			(xy 73.66 29.21) (xy 73.66 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b5e20ea-1a8b-4f29-b3a2-acf4f266be7c")
+	)
+	(polyline
+		(pts
+			(xy 246.38 45.72) (xy 246.38 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "880e9ab9-6f8f-42a4-a1dc-af5b5f3d7be0")
+	)
+	(polyline
+		(pts
+			(xy 101.6 45.72) (xy 101.6 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b630aba6-5840-4ee6-8729-37c7708ae4a9")
+	)
+	(polyline
+		(pts
+			(xy 73.66 165.1) (xy 273.05 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc340653-c3e4-4a54-90e7-fff9b67ec69d")
+	)
+	(polyline
+		(pts
+			(xy 73.66 29.21) (xy 273.05 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e416c0ea-21a3-43e4-9e40-be82fa8e3993")
+	)
+	(group ""
+		(uuid "3b563531-00fe-4cdd-86b4-bd8bf2e887e3")
+		(members "2127c5a3-46cd-4510-9292-cae4b87b0966" "65ec5ec1-1a24-4d74-b26a-094cd20ebad3"
+			"880e9ab9-6f8f-42a4-a1dc-af5b5f3d7be0" "b630aba6-5840-4ee6-8729-37c7708ae4a9"
+		)
+	)
+	(group ""
+		(uuid "4fd23eb7-6ce8-4151-83b9-b61824ef9692")
+		(members "42e5b06e-4d2d-4a66-ae8a-af808efa32cd" "7b5e20ea-1a8b-4f29-b3a2-acf4f266be7c"
+			"bc340653-c3e4-4a54-90e7-fff9b67ec69d" "e416c0ea-21a3-43e4-9e40-be82fa8e3993"
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
