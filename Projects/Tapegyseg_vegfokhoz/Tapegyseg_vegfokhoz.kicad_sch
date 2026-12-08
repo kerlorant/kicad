@@ -1607,7 +1607,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Conductor Tápegység"
+	(text "Végfok Tápegység"
 		(exclude_from_sim no)
 		(at 160.02 74.93 0)
 		(effects
