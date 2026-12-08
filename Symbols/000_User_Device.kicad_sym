@@ -613,17 +613,6 @@
 				)
 			)
 		)
-		(property "Érték2" "V"
-			(at 2.54 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(property "ki_keywords" "cap capacitor"
 			(at 0 0 0)
 			(show_name no)
@@ -7844,6 +7833,9 @@
 		(embedded_fonts no)
 	)
 	(symbol "Transistor_NPN_EBC"
+		(pin_numbers
+			(hide yes)
+		)
 		(pin_names
 			(offset 0)
 		)
@@ -8072,6 +8064,9 @@
 		(embedded_fonts no)
 	)
 	(symbol "Transistor_PNP_EBC"
+		(pin_numbers
+			(hide yes)
+		)
 		(pin_names
 			(offset 0)
 		)
