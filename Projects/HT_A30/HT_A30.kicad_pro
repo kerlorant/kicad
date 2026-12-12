@@ -430,7 +430,7 @@
         "uuid": "27a2a1e0-4276-4eaa-831a-649533ce0c42"
       }
     ],
-    "used_designators": "#PWR1-6,Bridge1-2,C1-11,Csatlakoz1-2,D1-2,F1,GND1,R1-14,T1-5",
+    "used_designators": "#PWR1-6,Bridge1-2,C1-11,Csatlakoz1-2,D1-4,F1,GND1,R1-14,T1-11",
     "variants": []
   },
   "sheets": [
