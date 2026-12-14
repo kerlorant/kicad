@@ -5444,6 +5444,16 @@
 		)
 		(uuid "206ba0a4-9958-4471-bafc-fc166404626f")
 	)
+	(text "Előerősítő"
+		(exclude_from_sim no)
+		(at 74.93 49.53 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+		)
+		(uuid "4b96b105-b7ac-40da-b787-b40355373f30")
+	)
 	(junction
 		(at 204.47 96.52)
 		(diameter 0)
