@@ -5444,6 +5444,16 @@
 		)
 		(uuid "206ba0a4-9958-4471-bafc-fc166404626f")
 	)
+	(text "T5 hőkapcsolatban a végtranzisztorokkal"
+		(exclude_from_sim no)
+		(at 149.86 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "45e2b997-edd0-4a69-a93b-b80b84678270")
+	)
 	(text "Előerősítő"
 		(exclude_from_sim no)
 		(at 74.93 49.53 0)
@@ -5453,6 +5463,16 @@
 			)
 		)
 		(uuid "4b96b105-b7ac-40da-b787-b40355373f30")
+	)
+	(text "HT A30 erősítő"
+		(exclude_from_sim no)
+		(at 140.97 50.8 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+		)
+		(uuid "bc124450-63cf-4ddd-bc0c-05c2bbd7e050")
 	)
 	(junction
 		(at 204.47 96.52)
