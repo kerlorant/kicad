@@ -3929,184 +3929,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "C_P_10"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 2.54 1.8162 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C_P"
-				(at 2.54 -0.7238 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Polarized capacitor, small symbol"
-				(at 0.508 -4.572 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CP_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_P_10_0_1"
-				(rectangle
-					(start -1.524 0.6858)
-					(end 1.524 0.3048)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.524 -0.3048)
-					(end 1.524 -0.6858)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 1.524) (xy -0.762 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 1.27) (xy -1.016 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_P_10_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 1.8542)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 1.8542)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "C_P_2"
 			(pin_numbers
 				(hide yes)
@@ -5314,184 +5136,6 @@
 				)
 			)
 			(symbol "C_P_8_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 1.8542)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 1.8542)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "C_P_9"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 2.54 1.8162 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C_P"
-				(at 2.54 -0.7238 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Polarized capacitor, small symbol"
-				(at 0.508 -4.572 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CP_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_P_9_0_1"
-				(rectangle
-					(start -1.524 0.6858)
-					(end 1.524 0.3048)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.524 -0.3048)
-					(end 1.524 -0.6858)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 1.524) (xy -0.762 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 1.27) (xy -1.016 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_P_9_1_1"
 				(pin passive line
 					(at 0 2.54 270)
 					(length 1.8542)
@@ -6808,12 +6452,6 @@
 		(uuid "13b3e4c5-4d35-450f-a81c-3453827f3844")
 	)
 	(junction
-		(at 222.25 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1444f20f-985c-4f2a-b3f1-541d45bc5da6")
-	)
-	(junction
 		(at 149.86 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6904,12 +6542,6 @@
 		(uuid "476b3aac-3432-4707-b7d1-0dab5e859a19")
 	)
 	(junction
-		(at 222.25 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4821f36c-d2c3-4cc8-bc40-d8406e10dbdf")
-	)
-	(junction
 		(at 201.93 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6968,12 +6600,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "682a6958-4e3c-4098-b5b2-4d567e231857")
-	)
-	(junction
-		(at 210.82 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "70510b9a-a593-481a-800f-a5e797af206f")
 	)
 	(junction
 		(at 124.46 137.16)
@@ -7060,6 +6686,12 @@
 		(uuid "966c0f55-54cd-4f0f-92c0-cfb32d1bef24")
 	)
 	(junction
+		(at 222.25 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b5746d2-5892-4b94-8902-dbb36f81b264")
+	)
+	(junction
 		(at 105.41 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7130,12 +6762,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b7f0bd50-e1d6-4384-9cf1-e62b1c14d5fa")
-	)
-	(junction
-		(at 222.25 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b94ea811-13b0-4c03-a980-3ab80b07414c")
 	)
 	(junction
 		(at 172.72 66.04)
@@ -7222,12 +6848,6 @@
 		(uuid "e0af8a37-9152-4e69-8fda-5a62b9cfd75d")
 	)
 	(junction
-		(at 210.82 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e6ca33dc-57be-41ae-8dd6-0d60ece39390")
-	)
-	(junction
 		(at 149.86 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7296,16 +6916,6 @@
 			(type default)
 		)
 		(uuid "04dfa147-22df-4352-bf90-33933ddba4c7")
-	)
-	(wire
-		(pts
-			(xy 219.71 86.36) (xy 222.25 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "051c133f-4a9f-48b6-8c0e-061564ec6da8")
 	)
 	(wire
 		(pts
@@ -7509,16 +7119,6 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 82.55) (xy 210.82 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17d00b45-e801-4383-a56e-711993b40ca9")
-	)
-	(wire
-		(pts
 			(xy 76.2 119.38) (xy 74.93 119.38)
 		)
 		(stroke
@@ -7719,6 +7319,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 90.17) (xy 224.79 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29438b1d-ac2b-4dab-bb5d-b5e28aff002f")
+	)
+	(wire
+		(pts
 			(xy 110.49 119.38) (xy 113.03 119.38)
 		)
 		(stroke
@@ -7786,16 +7396,6 @@
 			(type default)
 		)
 		(uuid "3650229a-4d56-4390-8a19-14685b645e77")
-	)
-	(wire
-		(pts
-			(xy 222.25 90.17) (xy 222.25 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "375dbbb9-e7eb-4c97-9322-51140289a2bd")
 	)
 	(wire
 		(pts
@@ -7926,16 +7526,6 @@
 			(type default)
 		)
 		(uuid "430ab412-cd88-43b8-a26e-7808147833be")
-	)
-	(wire
-		(pts
-			(xy 214.63 86.36) (xy 210.82 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43339281-0777-497d-9bd7-832a1168d906")
 	)
 	(wire
 		(pts
@@ -8086,16 +7676,6 @@
 			(type default)
 		)
 		(uuid "4e99ffca-2909-4d69-bbcb-f29aa05e4d7c")
-	)
-	(wire
-		(pts
-			(xy 224.79 82.55) (xy 224.79 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51957234-73db-4837-88de-7f2c37d14b4e")
 	)
 	(wire
 		(pts
@@ -8429,16 +8009,6 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 82.55) (xy 222.25 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "708228dc-cb38-4fb7-be85-1f17e3a6d1c4")
-	)
-	(wire
-		(pts
 			(xy 58.42 53.34) (xy 81.28 53.34)
 		)
 		(stroke
@@ -8466,16 +8036,6 @@
 			(type default)
 		)
 		(uuid "75e6635c-baa7-46ff-9155-e611b99b09df")
-	)
-	(wire
-		(pts
-			(xy 219.71 82.55) (xy 224.79 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75ffd223-fcfd-466d-ab4d-2768238536d8")
 	)
 	(wire
 		(pts
@@ -8536,16 +8096,6 @@
 			(type default)
 		)
 		(uuid "81836fc0-4b8e-4ffe-9439-a6ea28eee02e")
-	)
-	(wire
-		(pts
-			(xy 210.82 82.55) (xy 210.82 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82196d90-68c1-49c3-8dd2-b26c358ae806")
 	)
 	(wire
 		(pts
@@ -8979,6 +8529,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 90.17) (xy 222.25 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6194f0f-97ae-4e28-b254-d27a40cd953f")
+	)
+	(wire
+		(pts
 			(xy 149.86 130.81) (xy 149.86 137.16)
 		)
 		(stroke
@@ -9186,16 +8746,6 @@
 			(type default)
 		)
 		(uuid "c3661518-a6c3-4be3-aa8b-034e6bae8131")
-	)
-	(wire
-		(pts
-			(xy 210.82 86.36) (xy 210.82 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4038fb5-cb06-4af7-92df-1378c23f6bd8")
 	)
 	(wire
 		(pts
@@ -11010,86 +10560,6 @@
 		)
 	)
 	(symbol
-		(lib_name "C_P_10")
-		(lib_id "000_User_Device:C_P")
-		(at 217.17 82.55 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "27bdb845-e9ee-49e9-be80-f4cb59e131fe")
-		(property "Reference" "C18"
-			(at 213.36 81.28 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4700uF/50V"
-			(at 217.17 78.74 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 217.17 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 217.17 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor, small symbol"
-			(at 221.742 82.042 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9e8f80b4-104e-4f92-94fb-0122926c2d62")
-		)
-		(pin "2"
-			(uuid "8bfffa78-9e35-464b-b48b-be6287428e87")
-		)
-		(instances
-			(project "HT_A30"
-				(path "/27a2a1e0-4276-4eaa-831a-649533ce0c42"
-					(reference "C18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "000_User_Device:R")
 		(at 189.23 130.81 0)
 		(unit 1)
@@ -12095,87 +11565,6 @@
 			(project "HT_A30"
 				(path "/27a2a1e0-4276-4eaa-831a-649533ce0c42"
 					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "C_P_9")
-		(lib_id "000_User_Device:C_P")
-		(at 217.17 86.36 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3856b93a-6965-4c12-a5cc-3128cc1a5674")
-		(property "Reference" "C19"
-			(at 213.36 85.09 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4700uF/50V"
-			(at 233.68 86.36 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 217.17 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 217.17 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor, small symbol"
-			(at 221.742 85.852 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5fa1f53d-2fb0-4ecf-b967-512143ba593b")
-		)
-		(pin "1"
-			(uuid "fdf6ec3f-d9b7-4efe-8cf9-a695707ddbd9")
-		)
-		(instances
-			(project "HT_A30"
-				(path "/27a2a1e0-4276-4eaa-831a-649533ce0c42"
-					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -13567,7 +12956,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e462ef0-4bdc-4ede-bea0-13a3737273dd")
-		(property "Reference" "C20"
+		(property "Reference" "C18"
 			(at 213.36 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13577,9 +12966,8 @@
 				)
 			)
 		)
-		(property "Value" "4700uF/50V"
-			(at 233.68 93.98 90)
-			(hide yes)
+		(property "Value" "10000uF/50V"
+			(at 218.44 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13630,7 +13018,7 @@
 		(instances
 			(project "HT_A30"
 				(path "/27a2a1e0-4276-4eaa-831a-649533ce0c42"
-					(reference "C20")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -14341,7 +13729,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "758fc24f-8c53-45c8-b86e-e6c1635fd460")
-		(property "Reference" "C21"
+		(property "Reference" "C19"
 			(at 213.36 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14351,9 +13739,8 @@
 				)
 			)
 		)
-		(property "Value" "4700uF/50V"
-			(at 233.68 90.17 90)
-			(hide yes)
+		(property "Value" "10000uF/50V"
+			(at 217.8752 96.7469 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14404,7 +13791,7 @@
 		(instances
 			(project "HT_A30"
 				(path "/27a2a1e0-4276-4eaa-831a-649533ce0c42"
-					(reference "C21")
+					(reference "C19")
 					(unit 1)
 				)
 			)
