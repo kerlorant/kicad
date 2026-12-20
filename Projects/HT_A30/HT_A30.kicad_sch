@@ -11031,7 +11031,7 @@
 				)
 			)
 		)
-		(property "Value" "2200uF/50V"
+		(property "Value" "4700uF/50V"
 			(at 217.17 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12122,7 +12122,7 @@
 				)
 			)
 		)
-		(property "Value" "2200uF/50V"
+		(property "Value" "4700uF/50V"
 			(at 233.68 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -13577,7 +13577,7 @@
 				)
 			)
 		)
-		(property "Value" "2200uF/50V"
+		(property "Value" "4700uF/50V"
 			(at 233.68 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -14351,7 +14351,7 @@
 				)
 			)
 		)
-		(property "Value" "2200uF/50V"
+		(property "Value" "4700uF/50V"
 			(at 233.68 90.17 90)
 			(hide yes)
 			(show_name no)
