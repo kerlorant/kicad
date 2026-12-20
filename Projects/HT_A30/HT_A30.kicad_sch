@@ -6743,7 +6743,7 @@
 		)
 		(uuid "0ac2115b-ddf6-49fc-98ca-fdb0b6f8ab74")
 	)
-	(text "AC 46V"
+	(text "U0eff=48V AC"
 		(exclude_from_sim no)
 		(at 168.91 166.37 0)
 		(effects
@@ -12033,7 +12033,7 @@
 		(dnp no)
 		(uuid "373f9c80-db71-4783-a19e-9ec80faaf570")
 		(property "Reference" "C5"
-			(at 98.3361 113.03 90)
+			(at 97.79 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12042,8 +12042,8 @@
 				)
 			)
 		)
-		(property "Value" "10uF/35V"
-			(at 97.79 115.57 90)
+		(property "Value" "10uF MKP"
+			(at 96.52 116.84 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
