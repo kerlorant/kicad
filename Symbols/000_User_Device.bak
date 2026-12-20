@@ -408,6 +408,142 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "Atkotes_2p_C"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "AK"
+			(at 1.524 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Atkotes_2p_C_0_1"
+			(circle
+				(center -0.8662 -1.2699)
+				(radius 0.2838)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 3.2567 -1.2455)
+				(radius 0.2695)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Atkotes_2p_C_1_1"
+			(bezier
+				(pts
+					(xy -0.5333 -1.252) (xy 1.27 1.27) (xy 2.2988 -0.498) (xy 2.9609 -1.2704)
+				)
+				(stroke
+					(width 0.2)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin input line
+				(at -2.54 -1.27 0)
+				(length 2)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 5.08 -1.27 180)
+				(length 2)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "Bemenet"
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7590,9 +7726,9 @@
 		)
 		(symbol "Transformer_1P_2S_0_1"
 			(arc
-				(start -0.7884 3.6946)
-				(mid -1.1744 2.8182)
-				(end -2.0584 2.45)
+				(start -1.2449 3.8026)
+				(mid -1.6309 2.9262)
+				(end -2.5149 2.558)
 				(stroke
 					(width 0)
 					(type default)
@@ -7602,9 +7738,9 @@
 				)
 			)
 			(arc
-				(start -0.7884 1.1546)
-				(mid -1.1744 0.2782)
-				(end -2.0584 -0.09)
+				(start -1.2449 1.2626)
+				(mid -1.6309 0.3862)
+				(end -2.5149 0.018)
 				(stroke
 					(width 0)
 					(type default)
@@ -7614,9 +7750,9 @@
 				)
 			)
 			(arc
-				(start -0.7884 -1.3854)
-				(mid -1.1744 -2.2618)
-				(end -2.0584 -2.63)
+				(start -1.2449 -1.2774)
+				(mid -1.6309 -2.1538)
+				(end -2.5149 -2.522)
 				(stroke
 					(width 0)
 					(type default)
@@ -7626,9 +7762,9 @@
 				)
 			)
 			(arc
-				(start -0.7884 -3.9254)
-				(mid -1.1744 -4.8018)
-				(end -2.0584 -5.17)
+				(start -1.2449 -3.8174)
+				(mid -1.6309 -4.6938)
+				(end -2.5149 -5.062)
 				(stroke
 					(width 0)
 					(type default)
@@ -7638,9 +7774,9 @@
 				)
 			)
 			(arc
-				(start -2.0584 4.9646)
-				(mid -1.1604 4.5926)
-				(end -0.7884 3.6946)
+				(start -2.5149 5.0726)
+				(mid -1.6169 4.7006)
+				(end -1.2449 3.8026)
 				(stroke
 					(width 0)
 					(type default)
@@ -7650,9 +7786,9 @@
 				)
 			)
 			(arc
-				(start -2.0584 2.4246)
-				(mid -1.1604 2.0526)
-				(end -0.7884 1.1546)
+				(start -2.5149 2.5326)
+				(mid -1.6169 2.1606)
+				(end -1.2449 1.2626)
 				(stroke
 					(width 0)
 					(type default)
@@ -7662,9 +7798,9 @@
 				)
 			)
 			(arc
-				(start -2.0584 -0.1154)
-				(mid -1.1604 -0.4874)
-				(end -0.7884 -1.3854)
+				(start -2.5149 -0.0074)
+				(mid -1.6169 -0.3794)
+				(end -1.2449 -1.2774)
 				(stroke
 					(width 0)
 					(type default)
@@ -7674,9 +7810,9 @@
 				)
 			)
 			(arc
-				(start -2.0584 -2.6554)
-				(mid -1.1604 -3.0274)
-				(end -0.7884 -3.9254)
+				(start -2.5149 -2.5474)
+				(mid -1.6169 -2.9194)
+				(end -1.2449 -3.8174)
 				(stroke
 					(width 0)
 					(type default)
@@ -7856,7 +7992,7 @@
 		)
 		(symbol "Transformer_1P_2S_1_1"
 			(pin passive line
-				(at -9.6784 4.9646 0)
+				(at -10.16 5.08 0)
 				(length 7.62)
 				(name "AA"
 					(effects
@@ -7874,7 +8010,7 @@
 				)
 			)
 			(pin passive line
-				(at -9.6784 -5.1954 0)
+				(at -10.16 -5.08 0)
 				(length 7.62)
 				(name "AB"
 					(effects
