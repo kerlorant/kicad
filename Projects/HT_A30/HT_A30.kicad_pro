@@ -460,7 +460,7 @@
         "uuid": "27a2a1e0-4276-4eaa-831a-649533ce0c42"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-15,AK1-3,Be1,Bridge1-2,C1-27,CS1-4,CSatlakozás1-8,Csatlakoz1-2,Csatlakozo1,Csatlakozó1,D1-6,F1-2,GND1,OUT1,P1,PWR1-2,R1-37,T1-11,TR1,U1",
+    "used_designators": "#FLG1-2,#PWR1-15,AK1-3,Be1,Bridge1-2,C1-27,CS1-4,CSatlakozás1-11,Csatlakoz1-2,Csatlakozo1,Csatlakozó1,D1-6,F1-2,GND1,OUT1,P1,PWR1-2,R1-37,SW1-2,T1-11,TR1,U1",
     "variants": []
   },
   "sheets": [
