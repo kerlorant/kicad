@@ -14301,7 +14301,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TIP41"
+		(property "Value" "BD139-TIP41"
 			(at 152.4 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -481,8 +481,8 @@
 				)
 			)
 			(circle
-				(center 3.2567 -1.2455)
-				(radius 0.2695)
+				(center 3.2648 -1.2983)
+				(radius 0.2764)
 				(stroke
 					(width 0)
 					(type default)
@@ -507,7 +507,7 @@
 			)
 			(pin input line
 				(at -2.54 -1.27 0)
-				(length 2)
+				(length 1.4)
 				(name ""
 					(effects
 						(font
@@ -525,7 +525,7 @@
 			)
 			(pin input line
 				(at 5.08 -1.27 180)
-				(length 2)
+				(length 1.4)
 				(name ""
 					(effects
 						(font
@@ -9572,7 +9572,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0.5065 1.8744) (xy 2.54 5.08)
+					(xy 0.5065 1.8744) (xy 2.5429 4.5874)
 				)
 				(stroke
 					(width 0)
@@ -9620,7 +9620,7 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 5.0799) (xy 5.08 5.0799) (xy 5.0622 1.2817)
+					(xy 2.5413 4.5873) (xy 5.0813 4.5873) (xy 5.0622 1.2817)
 				)
 				(stroke
 					(width 0)
